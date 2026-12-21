@@ -30,6 +30,12 @@ Save and refresh n8n. The wildcard covers all pages on your instance.
 
 Localhost on port 5678, 127.0.0.1 on port 5678 and n8n.cloud are included by default.
 
+## Installation Demo
+
+![Animated installation guide](screenshots/installation-demo.gif)
+
+*Illustrated installation walkthrough (not a live screen recording).*
+
 ## Compatibility
 
 Version 1.0.0 is based on RC 2, visually tested by the author on self-hosted n8n 2.48.7 in Firefox. Other browsers and n8n versions have not yet been verified. The theme changes browser presentation only; no server-side installation is required.
