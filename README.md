@@ -1,30 +1,42 @@
 # Deep Indigo Glass for n8n
 
+![Version](https://img.shields.io/badge/version-1.0.0-6366f1)
+![License](https://img.shields.io/badge/license-MIT-818cf8)
+
 An unofficial browser-side UserCSS theme for n8n, featuring deep indigo gradients, glass-inspired surfaces and subtle hover transitions.
 
 ## Features
 
-- Redesigned workflow canvas, node editor, chat and logs
+- Redesigned workflow canvas, node editor, AI chat and logs
 - Indigo styling for credentials, executions, data tables and settings
 - Consistent dropdowns, dialogs and code editor surfaces
 - Preserved service icons and functional status colors
 
-## Status
-
-Version 1.0.0 is being prepared for public release. The release candidate has been visually tested on a self-hosted n8n instance in Firefox. Broader browser and version compatibility has not yet been verified.
-
 ## Installation
 
 1. Install [Stylus](https://add0n.com/stylus.html) for your browser.
-2. Once the theme file is published, open its raw UserCSS link from this repository and choose Install style.
-3. For a custom self-hosted domain, add your n8n URL to the style's included sites in Stylus.
-4. Refresh n8n. Disable other n8n themes to avoid conflicts.
+2. [**Install Deep Indigo Glass**](https://raw.githubusercontent.com/kertomaj/deep-indigo-glass-n8n/main/deep-indigo-glass.user.css) and confirm installation in Stylus.
+3. Disable any other n8n themes and refresh n8n.
 
-The theme changes browser presentation only; no server-side installation is required.
+### Custom self-hosted domain
+
+Open the theme in Stylus, find the personal list of included sites, enable the override option and add your URL with a trailing wildcard:
+
+```text
+https://your-n8n-domain.com/*
+```
+
+Save and refresh n8n. The wildcard covers all pages on your instance.
+
+Localhost on port 5678, 127.0.0.1 on port 5678 and n8n.cloud are included by default.
+
+## Compatibility
+
+Version 1.0.0 is based on RC 2, visually tested by the author on self-hosted n8n 2.48.7 in Firefox. Other browsers and n8n versions have not yet been verified. The theme changes browser presentation only; no server-side installation is required.
 
 ## Screenshots
 
-Demonstration screenshots will be added before the public release.
+Demonstration screenshots are pending upload.
 
 ## Feedback
 
