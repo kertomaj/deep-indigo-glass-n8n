@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.0.1] — 2026-12-21
+
+### Fixed
+
+- Match execution rings to node corners and keep the rotating indigo accent outside the icon area. Preserve n8n's running and waiting speeds and respect reduced motion.
+- Keep all styles inside the n8n URL scope.
+
+### Performance
+
+- Remove the duplicated 5,367-line block, backdrop blur and broad transitions.
+- Simplify canvas shadows and limit the loading shimmer to one cycle.
+
+### Interface
+
+- Style webhook URLs, the publication dialog, Add first step and resource list hover states.
+
 ## [1.0.0] — 2026-12-21
 
 Initial stable UserCSS version.
