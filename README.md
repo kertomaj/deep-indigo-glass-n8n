@@ -66,9 +66,19 @@ Version 1.0.0 is based on RC 2, visually tested by the author on self-hosted n8n
 
 ![Settings](screenshots/settings.webp)
 
-## Feedback
+## Feedback & Support
 
-Report visual issues through [GitHub Issues](https://github.com/kertomaj/deep-indigo-glass-n8n/issues). Include your n8n version, browser and a screenshot with sensitive information removed.
+Your feedback helps improve Deep Indigo Glass. Choose the appropriate template:
+
+- [Report a bug](https://github.com/kertomaj/deep-indigo-glass-n8n/issues/new?template=bug_report.md)
+- [Suggest a feature](https://github.com/kertomaj/deep-indigo-glass-n8n/issues/new?template=feature_request.md)
+- [Share a compatibility report](https://github.com/kertomaj/deep-indigo-glass-n8n/issues/new?template=compatibility_report.md)
+
+Please check [existing issues](https://github.com/kertomaj/deep-indigo-glass-n8n/issues) before submitting. Remove credentials, tokens, private URLs and personal data from screenshots.
+
+## Support the Project
+
+If you enjoy Deep Indigo Glass, consider giving the repository a ⭐ star. It helps others discover the theme and supports its continued development.
 
 ## License
 
