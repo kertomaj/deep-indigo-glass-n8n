@@ -38,27 +38,27 @@ Version 1.0.0 is based on RC 2, visually tested by the author on self-hosted n8n
 
 ### Overview
 
-![Overview](overview.webp)
+![Overview](screenshots/overview.webp)
 
 ### Workflow Editor
 
-![Workflow Editor](workflow-editor.webp)
+![Workflow Editor](screenshots/workflow-editor.webp)
 
 ### Node Editor
 
-![Node Editor](node-editor.webp)
+![Node Editor](screenshots/node-editor.webp)
 
 ### AI Chat and Logs
 
-![AI Chat and Logs](ai-chat.png)
+![AI Chat and Logs](screenshots/ai-chat.png)
 
 ### Executions
 
-![Executions](executions.webp)
+![Executions](screenshots/executions.webp)
 
 ### Settings
 
-![Settings](settings.webp)
+![Settings](screenshots/settings.webp)
 
 ## Feedback
 
