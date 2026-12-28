@@ -1,6 +1,6 @@
 # Deep Indigo Glass for n8n
 
-![Version](https://img.shields.io/badge/version-1.0.1-6366f1)
+![Version](https://img.shields.io/badge/version-1.0.2-6366f1)
 ![License](https://img.shields.io/badge/license-MIT-818cf8)
 
 An unofficial browser-side UserCSS theme for n8n, featuring deep indigo gradients, glass-inspired surfaces and subtle hover transitions.
@@ -20,13 +20,14 @@ An unofficial browser-side UserCSS theme for n8n, featuring deep indigo gradient
 
 ### Custom self-hosted domain
 
-Open the theme in Stylus, find the personal list of included sites, enable the override option and add your URL with a trailing wildcard:
+Open the theme in the Stylus editor. Add your own URL to each of the three general `@-moz-document` sections and the two Settings-only sections, using the appropriate URL prefix:
 
-```text
-https://your-n8n-domain.com/*
-```
+| Section | Additional URL prefix |
+| --- | --- |
+| General | `url-prefix("https://your-n8n-domain.com/")` |
+| Settings only | `url-prefix("https://your-n8n-domain.com/settings")` |
 
-Save and refresh n8n. The wildcard covers all pages on your instance.
+Separate each added condition with a comma. In the Stylus section UI, the equivalent is **URL beginning with**. Keep the Settings-only sections restricted to `/settings` so their relational selectors are inactive during workflow execution. A global included-sites override can defeat that separation. Save and refresh n8n. If you customize the source, keep a backup and reapply your domain configuration when installing a new version manually.
 
 Localhost on port 5678, 127.0.0.1 on port 5678 and n8n.cloud are included by default.
 
@@ -38,7 +39,7 @@ Localhost on port 5678, 127.0.0.1 on port 5678 and n8n.cloud are included by def
 
 ## Compatibility
 
-The 1.0.1 performance changes were tested by the author. The new execution ring still needs live verification. Version 1.0.0 was visually tested by the author on self-hosted n8n 2.48.7 in Firefox. Other browsers and n8n versions have not yet been verified. The theme changes browser presentation only; no server-side installation is required.
+Version 1.0.2 is based on the Performance Test build, tested by the author on a large workflow in self-hosted n8n using Firefox. The author confirmed that editor lag during execution disappeared in that test. Green success indicators and the native execution animation are retained. The publication cleanup was checked with a CSS parser. Performance can vary with workflow size and browser, and other browsers and n8n versions have not yet been verified. The theme changes browser presentation only; no server-side installation is required.
 
 ## Screenshots
 

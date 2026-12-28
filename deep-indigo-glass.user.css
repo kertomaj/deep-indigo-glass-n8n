@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Deep Indigo Glass Theme for n8n
 @namespace      deep-indigo-glass-n8n
-@version        1.0.1
+@version        1.0.2
 @description    Deep indigo gradients and glassmorphism for n8n.
 @author         kertomaj
 @homepageURL    https://github.com/kertomaj/deep-indigo-glass-n8n
@@ -57,7 +57,7 @@ body,
         #201e45 65%,
         #17172f 100%
     ) !important;
-    background-attachment: fixed !important;
+    background-attachment: scroll !important;
 }
 
 /* ===== ПРОЗРАЧНЫЕ СЛОИ ПОВЕРХ ГРАДИЕНТА ===== */
@@ -751,22 +751,6 @@ svg._wrapper_41x0z_16._success_41x0z_30 ._plus_41x0z_33 {
 
     box-shadow:
         inset 0 1px 0 rgba(196, 181, 253, 0.05) !important;
-}
-/* =====================================
-   DEEP INDIGO — NODE SUCCESS CHECKMARK
-   ===================================== */
-
-[data-test-id="canvas-node-status-mark-success"] {
-    color: #a78bfa !important;
-}
-
-[data-test-id="canvas-node-status-mark-success"] svg {
-    fill: #a78bfa !important;
-    color: #a78bfa !important;
-
-    filter: drop-shadow(
-        0 0 4px rgba(167, 139, 250, 0.45)
-    ) !important;
 }
 /* =====================================
    DEEP INDIGO — NODE DIAMONDS
@@ -1691,10 +1675,7 @@ span.action-toggle[data-test-id="add-resource"] > button[aria-expanded="true"] {
     transition: color .2s ease, background-color .2s ease, border-color .2s ease, transform .2s ease, opacity .2s ease !important;
 }
 
-._header_pf58l_1 ._tab_1xd39_14:hover {
-    color: #e0ddff !important;
-    background: rgba(99, 102, 241, 0.15) !important;
-}
+
 
 ._header_pf58l_1 ._activeTab_1xd39_92 {
     color: #ffffff !important;
@@ -3254,7 +3235,7 @@ body main#content [data-test-id="personal-settings-container"] ._link_ov0y2_1:ho
     linear-gradient(135deg, var(--ug-base-1) 0%, var(--ug-base-2) 50%, var(--ug-base-1) 100%) !important;
   background-size: 100% 100% !important;
   background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
+  background-attachment: scroll !important;
 }
 
 /* ───────── 2. Все слои поверх него — прозрачные ─────────
@@ -3659,6 +3640,9 @@ svg._logo_3frgn_1 path {
 ======================================== */
 
 /* Общий фон страницы */
+}
+
+@-moz-document url-prefix("http://localhost:5678/settings"), url-prefix("http://127.0.0.1:5678/settings"), regexp("https://([^/]+[.])?n8n[.]cloud/settings.*") {
 main#content:has([data-test-id="mcp-settings-header"]) {
     background: linear-gradient(
         135deg,
@@ -4153,6 +4137,11 @@ main#content:has(._row_1wmk7_451) ._description_1wmk7_555 {
 ======================================== */
 
 /* Внешние карточки пакетов */
+}
+
+@-moz-document url-prefix("http://localhost:5678/"),
+              url-prefix("http://127.0.0.1:5678/"),
+              domain("n8n.cloud") {
 main#content [data-test-id="community-package-card"] {
     background: transparent !important;
     border: none !important;
@@ -5156,15 +5145,7 @@ main#content ._nodesListPanel_1nzfj_63 ._renderedItems_1nzfj_47 {
    ===================================================================== */
 
 /* ───────── Палитра: те же значения, что у Publish ───────── */
-:root:root {
-  --btn-main:        linear-gradient(135deg, #6366f1 0%, #4f46e5 55%, #4338ca 100%);
-  --btn-main-hover:  linear-gradient(135deg, #818cf8 0%, #6366f1 55%, #4f46e5 100%);
-  --btn-arrow:       linear-gradient(135deg, #4f46e5, #3730a3);
-  --btn-arrow-hover: #6366f1;
-  --btn-border:      rgba(196, 181, 253, 0.45);
-  --btn-border-hover:#c4b5fd;
-  --btn-radius:      8px;
-}
+
 
 /* ───────── Группа: без обрезки по краям, чтобы работало свечение hover ───────── */
 :root:root ._executionButtons_gww6k_118 ._component_1ajuq_1._split_1ajuq_11 {
@@ -6071,9 +6052,17 @@ body .ag-root-wrapper :is(.ag-cell,.ag-header-cell) { border-color: rgba(167,139
 /* Credential connect: scoped to credential slot (verify in browser) */
 body [data-test-id="node-credentials-slot"] button:not([class*="iconOnly"]):not(:disabled) { background: linear-gradient(135deg,#312e81,#4338ca) !important; color: #e0ddff !important; border-color: rgba(167,139,250,.3) !important; }
 /* Settings: single gradient on outer wrapper */
+}
+
+@-moz-document url-prefix("http://localhost:5678/settings"), url-prefix("http://127.0.0.1:5678/settings"), regexp("https://([^/]+[.])?n8n[.]cloud/settings.*") {
 main#content:has([data-test-id*="settings"]) :is(._contentContainer_87jwj_1,._content_87jwj_1,._layout_5q562_2,._content_5q562_24),
 body:has([data-test-id="n8n-agent-settings"]) main#content :is(._contentContainer_87jwj_1,._content_87jwj_1,._layout_5q562_2,._content_5q562_24) { background: transparent !important; }
 /* Community package cards */
+}
+
+@-moz-document url-prefix("http://localhost:5678/"),
+              url-prefix("http://127.0.0.1:5678/"),
+              domain("n8n.cloud") {
 main#content ._packageCard_1yc62_9 { box-sizing: border-box !important; min-height: 76px !important; height: auto !important; padding: 16px !important; align-items: center !important; }
 main#content ._packageCard_1yc62_9 ._cardInfoContainer_1yc62_35 { min-width: 0 !important; }
 
@@ -6905,91 +6894,25 @@ button[aria-label="Edit value"]:hover {
    WEBHOOK URL — DEEP INDIGO GLASS
    ========================================== */
 
-.webhook-wrapper {
-    background: linear-gradient(
-        135deg,
-        rgba(99, 102, 241, 0.16),
-        rgba(49, 46, 129, 0.12)
-    ) !important;
 
-    border: 1px solid rgba(129, 140, 248, 0.25) !important;
-    border-radius: 8px !important;
-    padding: 10px 12px !important;
-
-    backdrop-filter: none !important;
-
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.04),
-        0 4px 12px rgba(0, 0, 0, 0.08) !important;
-
-    transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease !important;
-}
 
 /* Hover */
-.webhook-wrapper:hover {
-    background: linear-gradient(
-        135deg,
-        rgba(99, 102, 241, 0.26),
-        rgba(79, 70, 229, 0.16)
-    ) !important;
 
-    border-color: rgba(129, 140, 248, 0.55) !important;
-
-    box-shadow:
-        0 0 14px rgba(99, 102, 241, 0.15),
-        inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
-}
 
 /* Внутренние контейнеры */
-.webhook-wrapper .http-field,
-.webhook-wrapper .url-field {
-    background: transparent !important;
-    border: none !important;
-}
+
 
 /* HTTP Method */
-.webhook-wrapper .http-method {
-    background: linear-gradient(
-        135deg,
-        rgba(99, 102, 241, 0.40),
-        rgba(79, 70, 229, 0.25)
-    ) !important;
 
-    color: #c7d2fe !important;
-    border: 1px solid rgba(129, 140, 248, 0.35) !important;
-    border-radius: 5px !important;
-
-    padding: 3px 9px !important;
-    font-size: 11px !important;
-    font-weight: 600 !important;
-    letter-spacing: 0.5px !important;
-
-    box-shadow: 0 0 8px rgba(99, 102, 241, 0.12) !important;
-    transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease !important;
-}
 
 /* URL */
-.webhook-wrapper .webhook-url {
-    background: transparent !important;
-    color: #e0e7ff !important;
-    font-size: 12px !important;
-    line-height: 1.6 !important;
-    overflow-wrap: anywhere !important;
-    transition: color 0.25s ease !important;
-}
+
 
 /* URL Hover */
-.webhook-wrapper .webhook-url:hover {
-    color: #a5b4fc !important;
-}
+
 
 /* Подсветка метода при наведении */
-.webhook-wrapper:hover .http-method {
-    background: rgba(99, 102, 241, 0.45) !important;
-    border-color: rgba(165, 180, 252, 0.6) !important;
-    color: #ffffff !important;
-    box-shadow: 0 0 10px rgba(99, 102, 241, 0.25) !important;
-}/* ==========================================
+/* ==========================================
    WEBHOOK URL — DEEP INDIGO GLASS
    ========================================== */
 
@@ -7390,41 +7313,287 @@ button[aria-label="Edit value"]:hover {
     color: #ffffff !important;
     filter: drop-shadow(0 0 5px rgba(129, 140, 248, 0.6)) !important;
 }
+/* SUCCESS STATUS — GREEN */
 
-/* Execution status: use the theme's radius plus the outer ring offset.
-   Keep n8n's native running/waiting speeds and leave ports unclipped. */
-:is([data-test-id="canvas-default-node"], [data-test-id="canvas-trigger-node"]) {
-    --dig-ring-radius: 14px;
+[data-test-id="canvas-node-status-mark-success"],
+[data-test-id="canvas-node-status-mark-success"] svg {
+    color: #22c55e !important;
+    fill: #22c55e !important;
+    filter: none !important;
 }
-[data-test-id="canvas-configurable-node"] {
-    --dig-ring-radius: 16px;
-}
-[data-test-id="canvas-configuration-node"] {
-    --dig-ring-radius: 50%;
-}
+/* ==========================================
+   DEEP INDIGO GLASS — NDV POLISH
+   ========================================== */
 
-:is([data-test-id="canvas-default-node"], [data-test-id="canvas-trigger-node"],
-    [data-test-id="canvas-configurable-node"], [data-test-id="canvas-configuration-node"])
-    > [class*="_statusRing_"] {
-    inset: -3px !important;
-    border-radius: var(--dig-ring-radius) !important;
-    overflow: hidden !important;
-    pointer-events: none !important;
-    box-sizing: border-box !important;
-    padding: 2px !important;
-    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    mask-composite: exclude;
+/* 1. INPUT SCHEMA — фон иконок */
+
+[data-test-id="run-data-schema-header"] .icon {
+    background: rgba(99, 102, 241, 0.16) !important;
+    border: 1px solid rgba(167, 139, 250, 0.25) !important;
+    box-shadow: none !important;
 }
 
-[data-test-id^="canvas-"][data-test-id$="-node"] > [class*="_statusRing_"]::before {
-    background: conic-gradient(
-        #c4b5fd, #818cf8 18%, rgba(99, 102, 241, .24) 40% 65%, #818cf8 88%, #c4b5fd
+/* 2. OPTIONS — заголовок */
+
+.multi-parameter ._header_yg3vl_1 {
+    background: transparent !important;
+    border-color: rgba(167, 139, 250, 0.18) !important;
+}
+
+.multi-parameter [data-test-id="section-header-title"] {
+    color: #c7d2fe !important;
+}
+
+/* Add option и кнопка + */
+
+.multi-parameter [data-test-id="collection-parameter-add-header"],
+.multi-parameter [data-test-id="collection-parameter-add-dropdown"] {
+    background: rgba(99, 102, 241, 0.12) !important;
+    border: 1px solid rgba(167, 139, 250, 0.25) !important;
+    border-radius: 7px !important;
+    color: #c7d2fe !important;
+    box-shadow: none !important;
+}
+
+.multi-parameter [data-test-id="collection-parameter-add-header"]:hover,
+.multi-parameter [data-test-id="collection-parameter-add-dropdown"]:hover {
+    background: rgba(99, 102, 241, 0.28) !important;
+    border-color: #818cf8 !important;
+    color: #ffffff !important;
+}
+
+/* 3. EXPRESSION — окно Result */
+
+[data-reka-popper-content-wrapper] ._popover_yjb4n_1 {
+    background: linear-gradient(
+        145deg, #201e45, #17172f
     ) !important;
+
+    border: 1px solid rgba(167, 139, 250, 0.30) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    [data-test-id^="canvas-"][data-test-id$="-node"] > [class*="_statusRing_"]::before {
-        animation: none !important;
-    }
+._popover_yjb4n_1 ._dropdown_yjb4n_7,
+._popover_yjb4n_1 ._body_yjb4n_19,
+._popover_yjb4n_1 [data-test-id="inline-expression-editor-output"],
+._popover_yjb4n_1 .cm-editor,
+._popover_yjb4n_1 .cm-scroller {
+    background: transparent !important;
+}
+
+._popover_yjb4n_1 ._header_yjb4n_31,
+._popover_yjb4n_1 ._footer_yjb4n_28 {
+    background: rgba(99, 102, 241, 0.08) !important;
+    border-color: rgba(167, 139, 250, 0.18) !important;
+    color: #c7d2fe !important;
+}
+
+._popover_yjb4n_1 ._tip_gydtj_1 {
+    background: transparent !important;
+}
+
+._popover_yjb4n_1 a {
+    color: #a5b4fc !important;
+}
+
+/* Стрелочки Result */
+
+._popover_yjb4n_1
+:is(
+    [data-test-id="inline-expression-editor-item-prev"],
+    [data-test-id="inline-expression-editor-item-next"]
+) {
+    background: rgba(99, 102, 241, 0.12) !important;
+    color: #c7d2fe !important;
+    border-radius: 5px !important;
+}
+
+._popover_yjb4n_1 button:disabled {
+    opacity: 0.4 !important;
+}
+
+/* 4. SETTINGS HINTS — Retry / Continue on error */
+
+[data-test-id="run-data-hints"] ._settingsHint_1qg3p_1 {
+    background: rgba(99, 102, 241, 0.08) !important;
+    border: 1px solid rgba(167, 139, 250, 0.20) !important;
+    border-radius: 8px !important;
+}
+
+[data-test-id="run-data-hints"] ._iconWrapper_1qg3p_23 {
+    background: rgba(99, 102, 241, 0.16) !important;
+    border-radius: 6px !important;
+    color: #a5b4fc !important;
+}
+
+[data-test-id="run-data-hints"] ._message_1qg3p_36 {
+    color: #c7d2fe !important;
+}
+
+/* 5. BINARY DATA — карточки файлов */
+
+._binaryRow_z40kf_30 ._binaryCell_z40kf_35 {
+    background: linear-gradient(
+        145deg, #25215e, #191930
+    ) !important;
+
+    border: 1px solid rgba(167, 139, 250, 0.25) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+._binaryRow_z40kf_30 ._binaryHeader_z40kf_47 {
+    background: rgba(99, 102, 241, 0.18) !important;
+    border-color: rgba(167, 139, 250, 0.18) !important;
+    color: #e0e7ff !important;
+    border-radius: 6px !important;
+}
+
+._binaryRow_z40kf_30 ._binaryValue_z40kf_67 {
+    color: #c7d2fe !important;
+}
+
+/* View */
+
+[data-test-id="ndv-view-binary-data"] {
+    background: linear-gradient(
+        135deg, #6366f1, #4f46e5
+    ) !important;
+    border-color: #818cf8 !important;
+    color: #ffffff !important;
+}
+
+/* Download */
+
+[data-test-id="ndv-download-binary-data"] {
+    background: rgba(99, 102, 241, 0.12) !important;
+    border-color: rgba(167, 139, 250, 0.30) !important;
+    color: #c7d2fe !important;
+}
+
+[data-test-id="ndv-view-binary-data"]:hover,
+[data-test-id="ndv-download-binary-data"]:hover {
+    background: #4f46e5 !important;
+    color: #ffffff !important;
+}
+
+/* 6. EDIT NOTES — модальное окно */
+
+.el-dialog:has(> .el-dialog__body > .ignore-key-press-canvas textarea[rows="15"]) {
+    background: linear-gradient(
+        145deg, #312e81, #17172f
+    ) !important;
+
+    border: 1px solid rgba(167, 139, 250, 0.30) !important;
+    border-radius: 14px !important;
+}
+
+/* Поле заметок */
+
+.el-dialog__body > .ignore-key-press-canvas
+.n8n-input__wrapper:has(textarea[rows="15"]) {
+    background: #191930 !important;
+    border: 1px solid rgba(167, 139, 250, 0.25) !important;
+    border-radius: 8px !important;
+}
+
+.el-dialog__body > .ignore-key-press-canvas textarea[rows="15"] {
+    background: transparent !important;
+    color: #e0e7ff !important;
+}
+/* EXECUTE — SINGLE BUTTON FIX */
+
+:root:root [class*="_executionButtons_"]
+[class*="_component_"]:not([class*="_split_"])
+button[data-test-id="execute-workflow-button"] {
+    border-radius: 9px !important;
+    border-right: 1px solid var(--btn-border, #818cf8) !important;
+}
+/* ==========================================
+   NDV DISPLAY MODE — SEGMENT CONTROL
+   ========================================== */
+
+/* Контейнер переключателя */
+:root:root [data-test-id="ndv-run-data-display-mode"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 3px !important;
+    padding: 3px !important;
+
+    background: rgba(49, 46, 129, 0.25) !important;
+    border: 1px solid rgba(167, 139, 250, 0.25) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+/* Кнопки с иконками */
+:root:root [data-test-id="ndv-run-data-display-mode"]
+button[class*="_square_"] {
+    width: 26px !important;
+    min-width: 26px !important;
+    height: 26px !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    border-radius: 5px !important;
+    color: #a5b4fc !important;
+    box-shadow: none !important;
+
+    transition: background-color 0.15s ease,
+                color 0.15s ease !important;
+}
+
+/* Размер иконок */
+[data-test-id="ndv-run-data-display-mode"]
+button[class*="_square_"] svg {
+    width: 14px !important;
+    height: 14px !important;
+}
+
+/* Hover */
+:root:root [data-test-id="ndv-run-data-display-mode"]
+button[class*="_square_"]:hover {
+    background: rgba(99, 102, 241, 0.22) !important;
+    color: #ffffff !important;
+}
+
+/* Активная кнопка */
+:root:root [data-test-id="ndv-run-data-display-mode"]
+button[class*="_square_"][data-state="checked"] {
+    background: linear-gradient(
+        135deg, #6366f1, #4f46e5
+    ) !important;
+    border-color: rgba(165, 180, 252, 0.5) !important;
+    color: #ffffff !important;
+}
+/* ==========================================
+   TOOLTIPS — DEEP INDIGO GLASS
+   ========================================== */
+
+[data-test-id="tooltip-content"].n8n-tooltip {
+    background: linear-gradient(
+        135deg, #312e81, #201e45
+    ) !important;
+
+    border: 1px solid rgba(167, 139, 250, 0.35) !important;
+    border-radius: 8px !important;
+    color: #e0e7ff !important;
+    padding: 6px 10px !important;
+    box-shadow: none !important;
+}
+
+/* Клавиатурные сокращения */
+.n8n-tooltip [class*="_shortcut_"] {
+    gap: 5px !important;
+
+    --n8n--kbd-bg: rgba(129, 140, 248, 0.25) !important;
+    --n8n--kbd-border: rgba(167, 139, 250, 0.25) !important;
+    --n8n--kbd-text: #e0e7ff !important;
 }
 }
